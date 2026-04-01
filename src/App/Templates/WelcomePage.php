@@ -1,0 +1,3 @@
+<strong>
+    <?= $data['say'] ?>
+</strong>

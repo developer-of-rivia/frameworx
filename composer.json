@@ -1,0 +1,16 @@
+{
+    "name": "oloref/frameworx",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Oloref\\Frameworx\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Yuri",
+            "email": "samping2money@gmail.com"
+        }
+    ],
+    "require": {}
+}
